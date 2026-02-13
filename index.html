@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine's Day ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url("bg1.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  position: relative;
+  touch-action: manipulation;
+}
+
+/* Dark overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: -1;
+}
+
+.page {
+  min-height: 100vh;
+  width: 100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 30px 20px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.page.active {
+  display: flex;
+  animation: fade 0.6s ease;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 16px 35px;
+  border: none;
+  border-radius: 40px;
+  background: #ff4b7d;
+  color: white;
+  font-size: 18px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 80%;
+  max-width: 300px;
+}
+
+button:hover {
+  background: #ff2e6e;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Envelope */
+.envelope {
+  font-size: 100px;
+  cursor: pointer;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+/* Letter box */
+.letter-box {
+  max-width: 320px;
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+  display: none;
+}
+
+/* Slider */
+.slider {
+  width: 95%;
+  max-width: 320px;
+  height: 350px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.slider img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: none;
+  border-radius: 20px;
+}
+
+.slider img.active {
+  display: block;
+}
+
+/* Love animation */
+.love-animation {
+  font-size: 40px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+.cat {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  width: 60px;
+}
+
+/* Result Image */
+.result-img {
+  width: 250px;
+  margin-top: 20px;
+  display: none;
+  border-radius: 20px;
+}
+
+/* ✨ Wiggling Floating Text */
+.wiggle-text {
+  position: absolute;
+  bottom: 120px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  display: none;
+  animation: wiggle 1s infinite ease-in-out;
+  text-shadow: 0 0 10px pink;
+}
+
+@keyframes wiggle {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(4deg); }
+  50% { transform: rotate(-4deg); }
+  75% { transform: rotate(2deg); }
+  100% { transform: rotate(0deg); }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <h1>Happy Valentine's Day My BABYGURL ❤️</h1>
+  <button onclick="startWebsite()">Click to Start 💌</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <h2>Click the Envelope 💕</h2>
+  <div class="envelope" onclick="openLetter()">💌</div>
+
+  <div class="letter-box" id="letterBox">
+    <p>
+       YOU'RE MY EVERYTHING MY BABYGURL I COULD NEVER BE THIS LUCK TO HAVE YOU 
+      IN MY LIFE YOU MEAN THE WHOLE WORLD TO ME, YOU BRING SMILE ON MY FACE EVERYDAY YOU MAKE ME THE HAPPIEST GUY
+       EVER ALIVE IN THE WORLD AND I WANNA GIVE YOU MY EVERYTHING AND LOVE YOU WITH EVERYTHING I HAVE, YOU DESERVE THE WHOLE WORLD,
+      I'LL ALWAYS LOVEE YOUR WITH MY SOUL AND MY ENTIRE WHOLE HEART, YOU'RE ALWAYS 
+      MY FIRST PRIORITY AND YOUR HAPPINESS WILL BE, I'LL MAKE SURE YOU SEE YOURSELF STRONG IN
+       ALL SITUATION ALWAYS WITH ME CUS WE'RE TOGETHER ALWAYS I'LL WALK BESIDE YOU 
+      THROUGH EVERY SEASON OF LIFE, GROWING OLD WITH LOVE, GRATITUDE AND A STABLE STRENGTH MY
+       HEART WILL ALWAYS CHOOSE YOU AND WE'LL ALWAYS BE PATIENT AND BE WITH EACH OTHER EVERY
+        SINGLE TIME WE SOON GOING TO BE TOGETHER, YOU'RE ALWAYS MY SWEET LITTLE GIRL THE MOST PERFECT AND PRETTIEST GIRL IN THE WORLD
+        .I LOVEEEEEE YOUUUU SOOOOO MUCHHHHH❤️<br><br>
+    </p>
+    <button onclick="nextPage(3)">Next 😘</button>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <h2>My Pretty Wifey 💕</h2>
+
+  <div class="slider">
+    <img src="her1.jpeg" class="active">
+    <img src="her2.jpeg">
+    <img src="her3.jpeg">
+    <img src="her4.jpeg">
+    <img src="her5.jpeg">
+    <img src="her6.jpeg">
+    <img src="her7.jpeg">
+  </div>
+
+  <button onclick="nextPage(4)">You Mean The World To Me 😚</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+  <h2>My Love for You is the Greatest 💕</h2>
+  <button onclick="nextPage(5)">Go To Final ❤️</button>
+</div>
+
+<!-- PAGE 5 FINAL -->
+<div class="page" id="page5">
+  <h1 class="love-animation">Choose One 💕</h1>
+
+  <button onclick="showLove()">❤️ I Love You</button>
+  <button onclick="showToink()">💕 Toink Toink</button>
+
+  <img src="love.gif" id="loveImg" class="result-img">
+  <img src="her33.jpeg" id="toinkImg" class="result-img">
+
+  <!-- Wiggling Text -->
+  <div id="toinkText" class="wiggle-text">
+    slap me on my ass hehe thaap thaap YOUR DIVA😚
+  </div>
+</div>
+
+<img src="cat-heart.gif" class="cat">
+
+<script>
+const pages = document.querySelectorAll(".page");
+const music = document.getElementById("bgMusic");
+
+function showPage(pageNumber) {
+  pages.forEach(p => p.classList.remove("active"));
+  document.getElementById("page" + pageNumber).classList.add("active");
+}
+
+function startWebsite() {
+  music.volume = 0.7;
+  music.play().catch(()=>{});
+  showPage(2);
+}
+
+function nextPage(pageNumber) {
+  showPage(pageNumber);
+}
+
+function openLetter() {
+  document.getElementById("letterBox").style.display = "block";
+}
+
+/* Final Buttons */
+function showLove(){
+  document.getElementById("loveImg").style.display="block";
+  document.getElementById("toinkImg").style.display="none";
+  document.getElementById("toinkText").style.display="none";
+}
+
+function showToink(){
+  document.getElementById("toinkImg").style.display="block";
+  document.getElementById("loveImg").style.display="none";
+  document.getElementById("toinkText").style.display="block";
+}
+
+/* Slideshow */
+let slides = document.querySelectorAll(".slider img");
+let index = 0;
+
+setInterval(() => {
+  slides[index].classList.remove("active");
+  index = (index + 1) % slides.length;
+  slides[index].classList.add("active");
+}, 2500);
+</script>
+
+</body>
+</html>
